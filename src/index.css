@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sidd-primary: #4f46e5;
+  --color-sidd-dark: #0f172a;
+  --font-sans: 'Inter', sans-serif;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3a3a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  overflow-y: auto;
+  /* Allow scroll if needed */
+}
